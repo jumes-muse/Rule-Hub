@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-25 10:49",
   "repo": "https://github.com/your98k/Rule-Hub",
-  "base": "https://your98k.github.io/Rule-Hub",
+  "base": "https://rules.jumes.cc.cd",
   "plugins": [
     {
       "id": "cainiao-stash",
@@ -39,12 +39,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CaiNiao.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CaiNiao.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CaiNiao.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CaiNiao.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CaiNiao.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CaiNiao.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CaiNiao.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CaiNiao.stoverride"
       },
       "imageUrl": "./assets/icons/b060d02209-cainiaoguoguo.png"
     },
@@ -79,12 +79,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Amap.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Amap.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Amap.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Amap.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Amap.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Amap.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Amap.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Amap.stoverride"
       },
       "imageUrl": "./assets/icons/db4daa2b59-Amap.png"
     },
@@ -112,12 +112,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DragonRead.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DragonRead.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DragonRead.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DragonRead.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DragonRead.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DragonRead.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DragonRead.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DragonRead.stoverride"
       },
       "imageUrl": "./assets/icons/a64e7b92be-fanqiexiaoshuo.png"
     },
@@ -164,12 +164,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/RedNote.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/RedNote.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/RedNote.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/RedNote.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/RedNote.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/RedNote.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/RedNote.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/RedNote.stoverride"
       },
       "imageUrl": "./assets/icons/e372024b56-xiaohongshu.png"
     },
@@ -226,12 +226,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/JingDong.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/JingDong.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/JingDong.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/JingDong.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/JingDong.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/JingDong.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/JingDong.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/JingDong.stoverride"
       },
       "imageUrl": "./assets/icons/0d5ef9d856-jingdong.png"
     },
@@ -312,12 +312,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Porntube.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Porntube.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Porntube.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Porntube.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Porntube.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Porntube.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Porntube.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Porntube.stoverride"
       },
       "imageUrl": "./assets/icons/7663d7af59-porntube.png"
     },
@@ -357,12 +357,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TxvideoAD.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/TxvideoAD.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/TxvideoAD.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/TxvideoAD.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/TxvideoAD.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/TxvideoAD.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TxvideoAD.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/TxvideoAD.stoverride"
       },
       "imageUrl": "./assets/icons/90d8934cbd-tengxunshipin.png"
     },
@@ -399,12 +399,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/YoukuVideo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/YoukuVideo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/YoukuVideo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/YoukuVideo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/YoukuVideo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/YoukuVideo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/YoukuVideo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/YoukuVideo.stoverride"
       },
       "imageUrl": "./assets/icons/ed0be0529b-youkushipin.png"
     },
@@ -442,12 +442,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ColorfulCloudsWeatherPro.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ColorfulCloudsWeatherPro.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ColorfulCloudsWeatherPro.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ColorfulCloudsWeatherPro.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ColorfulCloudsWeatherPro.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ColorfulCloudsWeatherPro.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ColorfulCloudsWeatherPro.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ColorfulCloudsWeatherPro.stoverride"
       },
       "imageUrl": "./assets/icons/b481b3f61e-ColorfulCloudsWeatherPro.png"
     },
@@ -477,12 +477,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/iRingo_WeatherKit.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/iRingo_WeatherKit.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/iRingo_WeatherKit.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/iRingo_WeatherKit.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/iRingo_WeatherKit.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/iRingo_WeatherKit.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/iRingo_WeatherKit.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/iRingo_WeatherKit.stoverride"
       },
       "imageUrl": "./assets/icons/b6380bc726-AppleWeather.png"
     },
@@ -510,12 +510,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AdBlock.Unified.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/AdBlock.Unified.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/AdBlock.Unified.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/AdBlock.Unified.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/AdBlock.Unified.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/AdBlock.Unified.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AdBlock.Unified.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/AdBlock.Unified.stoverride"
       },
       "imageUrl": "./assets/icons/f40f13e34d-AdBlock.png"
     },
@@ -543,12 +543,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HongGuo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/HongGuo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/HongGuo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/HongGuo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/HongGuo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/HongGuo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HongGuo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/HongGuo.stoverride"
       },
       "imageUrl": "./assets/icons/3b7eb7b3c3-hongguoduanju.png"
     },
@@ -576,12 +576,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BankVPNGuard.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/BankVPNGuard.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/BankVPNGuard.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/BankVPNGuard.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/BankVPNGuard.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/BankVPNGuard.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BankVPNGuard.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/BankVPNGuard.stoverride"
       },
       "imageUrl": "./assets/icons/a9f1e6bd69-BankVPNGuard.png"
     },
@@ -612,12 +612,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QuarkBrowser.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/QuarkBrowser.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/QuarkBrowser.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/QuarkBrowser.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/QuarkBrowser.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/QuarkBrowser.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QuarkBrowser.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/QuarkBrowser.stoverride"
       },
       "imageUrl": "./assets/icons/dc25726480-quark.png"
     },
@@ -650,12 +650,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Alipan.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Alipan.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Alipan.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Alipan.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Alipan.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Alipan.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Alipan.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Alipan.stoverride"
       },
       "imageUrl": "./assets/icons/3e0b99f724-alidrive.png"
     },
@@ -688,12 +688,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BaiduNetDisk.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/BaiduNetDisk.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/BaiduNetDisk.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/BaiduNetDisk.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/BaiduNetDisk.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/BaiduNetDisk.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BaiduNetDisk.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/BaiduNetDisk.stoverride"
       },
       "imageUrl": "./assets/icons/05464a055e-BaiduNetDisk.png"
     },
@@ -730,12 +730,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChinaMobile.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ChinaMobile.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ChinaMobile.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ChinaMobile.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ChinaMobile.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ChinaMobile.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChinaMobile.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ChinaMobile.stoverride"
       },
       "imageUrl": "./assets/icons/4c94b7f6f7-ChinaMobile.png"
     },
@@ -765,12 +765,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CoolApk.AdBlock.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CoolApk.AdBlock.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CoolApk.AdBlock.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CoolApk.AdBlock.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CoolApk.AdBlock.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CoolApk.AdBlock.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CoolApk.AdBlock.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CoolApk.AdBlock.stoverride"
       },
       "imageUrl": "./assets/icons/f215dbdd07-CoolApk.png"
     },
@@ -803,12 +803,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MiguVideo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MiguVideo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MiguVideo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MiguVideo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MiguVideo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MiguVideo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MiguVideo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MiguVideo.stoverride"
       },
       "imageUrl": "./assets/icons/bbb891c7e9-MiguVideo.png"
     },
@@ -841,12 +841,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/NeteaseMusic.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/NeteaseMusic.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/NeteaseMusic.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/NeteaseMusic.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/NeteaseMusic.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/NeteaseMusic.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/NeteaseMusic.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/NeteaseMusic.stoverride"
       },
       "imageUrl": "./assets/icons/b6d6db29d7-NeteaseMusic.png"
     },
@@ -878,12 +878,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/PinDuoDuo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/PinDuoDuo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/PinDuoDuo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/PinDuoDuo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/PinDuoDuo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/PinDuoDuo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/PinDuoDuo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/PinDuoDuo.stoverride"
       },
       "imageUrl": "./assets/icons/682b644b5f-pinduoduo.png"
     },
@@ -914,12 +914,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ZhiHu.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ZhiHu.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ZhiHu.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ZhiHu.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ZhiHu.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ZhiHu.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ZhiHu.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ZhiHu.stoverride"
       },
       "imageUrl": "./assets/icons/abc146d09f-zhihu.png"
     },
@@ -952,12 +952,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BaiduMap.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/BaiduMap.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/BaiduMap.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/BaiduMap.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/BaiduMap.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/BaiduMap.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BaiduMap.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/BaiduMap.stoverride"
       },
       "imageUrl": "./assets/icons/7e881e9c6b-BaiduMap.png"
     },
@@ -990,12 +990,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DouBan.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DouBan.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DouBan.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DouBan.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DouBan.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DouBan.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DouBan.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DouBan.stoverride"
       },
       "imageUrl": "./assets/icons/b5bbbb8ece-DouBan.png"
     },
@@ -1026,12 +1026,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MCloud.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MCloud.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MCloud.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MCloud.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MCloud.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MCloud.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MCloud.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MCloud.stoverride"
       },
       "imageUrl": "./assets/icons/8c7564e1db-chinamobilemcloud.png"
     },
@@ -1076,12 +1076,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MeituanWaimai.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MeituanWaimai.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MeituanWaimai.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MeituanWaimai.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MeituanWaimai.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MeituanWaimai.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MeituanWaimai.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MeituanWaimai.stoverride"
       },
       "imageUrl": "./assets/icons/2f7a28c8ca-MeituanWaimai.png"
     },
@@ -1120,12 +1120,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/WeiBo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/WeiBo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/WeiBo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/WeiBo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/WeiBo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/WeiBo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/WeiBo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/WeiBo.stoverride"
       },
       "imageUrl": "./assets/icons/6f33153377-WeiBo.png"
     },
@@ -1155,12 +1155,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/123Pan.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/123Pan.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/123Pan.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/123Pan.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/123Pan.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/123Pan.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/123Pan.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/123Pan.stoverride"
       },
       "imageUrl": "./assets/icons/31a0cf5728-123.png"
     },
@@ -1194,12 +1194,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AiHuiShou.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/AiHuiShou.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/AiHuiShou.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/AiHuiShou.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/AiHuiShou.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/AiHuiShou.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AiHuiShou.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/AiHuiShou.stoverride"
       },
       "imageUrl": "./assets/icons/f89389a951-AiHuiShou.png"
     },
@@ -1231,12 +1231,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BaiduTieba.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/BaiduTieba.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/BaiduTieba.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/BaiduTieba.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/BaiduTieba.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/BaiduTieba.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BaiduTieba.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/BaiduTieba.stoverride"
       },
       "imageUrl": "./assets/icons/d5727f83f8-BaiduTieba.png"
     },
@@ -1267,12 +1267,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BaiduWenku.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/BaiduWenku.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/BaiduWenku.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/BaiduWenku.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/BaiduWenku.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/BaiduWenku.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BaiduWenku.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/BaiduWenku.stoverride"
       },
       "imageUrl": "./assets/icons/db4962bc19-BaiduWenku.png"
     },
@@ -1346,12 +1346,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Bank.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Bank.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Bank.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Bank.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Bank.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Bank.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Bank.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Bank.stoverride"
       },
       "imageUrl": "./assets/icons/06f31c3aa5-zhaoshangyinhang.png"
     },
@@ -1397,12 +1397,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BodianMusic.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/BodianMusic.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/BodianMusic.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/BodianMusic.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/BodianMusic.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/BodianMusic.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BodianMusic.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/BodianMusic.stoverride"
       },
       "imageUrl": "./assets/icons/fcd51105ff-bodianyinyue.png"
     },
@@ -1437,12 +1437,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CaiXin.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CaiXin.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CaiXin.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CaiXin.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CaiXin.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CaiXin.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CaiXin.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CaiXin.stoverride"
       },
       "imageUrl": "./assets/icons/656064e3b2-CaiXin.png"
     },
@@ -1482,12 +1482,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CheLaiLe.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CheLaiLe.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CheLaiLe.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CheLaiLe.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CheLaiLe.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CheLaiLe.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CheLaiLe.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CheLaiLe.stoverride"
       },
       "imageUrl": "./assets/icons/9c35895555-buschelaile.png"
     },
@@ -1517,12 +1517,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChinaBroadnet.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ChinaBroadnet.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ChinaBroadnet.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ChinaBroadnet.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ChinaBroadnet.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ChinaBroadnet.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChinaBroadnet.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ChinaBroadnet.stoverride"
       },
       "imageUrl": "./assets/icons/a2efe15b84-ChinaBroadcastNetwork.png"
     },
@@ -1553,12 +1553,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChinaUnicom.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ChinaUnicom.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ChinaUnicom.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ChinaUnicom.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ChinaUnicom.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ChinaUnicom.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChinaUnicom.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ChinaUnicom.stoverride"
       },
       "imageUrl": "./assets/icons/b0f7272eb1-liantong-0-.png"
     },
@@ -1588,12 +1588,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CoolApk.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CoolApk.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CoolApk.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CoolApk.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CoolApk.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CoolApk.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CoolApk.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CoolApk.stoverride"
       },
       "imageUrl": "./assets/icons/02dade3fe8-kuancoolapk.png"
     },
@@ -1623,12 +1623,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CosmosFM.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CosmosFM.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CosmosFM.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CosmosFM.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CosmosFM.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CosmosFM.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CosmosFM.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CosmosFM.stoverride"
       },
       "imageUrl": "./assets/icons/838e265b8c-xiaoyuzhou.png"
     },
@@ -1660,12 +1660,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Ctrip.fmz200.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Ctrip.fmz200.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Ctrip.fmz200.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Ctrip.fmz200.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Ctrip.fmz200.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Ctrip.fmz200.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Ctrip.fmz200.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Ctrip.fmz200.stoverride"
       },
       "imageUrl": "./assets/icons/1efaccc573-CtripTravel.png"
     },
@@ -1695,12 +1695,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DaMai.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DaMai.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DaMai.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DaMai.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DaMai.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DaMai.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DaMai.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DaMai.stoverride"
       },
       "imageUrl": "./assets/icons/06b09b1d3a-DaMai.png"
     },
@@ -1730,12 +1730,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DeWu.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DeWu.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DeWu.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DeWu.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DeWu.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DeWu.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DeWu.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DeWu.stoverride"
       },
       "imageUrl": "./assets/icons/a858264a29-dewu.png"
     },
@@ -1789,12 +1789,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DiDi.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DiDi.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DiDi.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DiDi.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DiDi.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DiDi.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DiDi.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DiDi.stoverride"
       },
       "imageUrl": "./assets/icons/e56edd27a7-DiDi.png"
     },
@@ -1827,12 +1827,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DingDongMaiCai.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DingDongMaiCai.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DingDongMaiCai.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DingDongMaiCai.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DingDongMaiCai.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DingDongMaiCai.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DingDongMaiCai.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DingDongMaiCai.stoverride"
       },
       "imageUrl": "./assets/icons/5d62c45bfa-DingDongMaiCai.png"
     },
@@ -1865,12 +1865,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Douyin_HK.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Douyin_HK.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Douyin_HK.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Douyin_HK.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Douyin_HK.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Douyin_HK.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Douyin_HK.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Douyin_HK.stoverride"
       },
       "imageUrl": "./assets/icons/a9743a9db0-tiktok.png"
     },
@@ -1901,12 +1901,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Ezviz.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Ezviz.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Ezviz.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Ezviz.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Ezviz.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Ezviz.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Ezviz.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Ezviz.stoverride"
       },
       "imageUrl": "./assets/icons/21d01d7d2b-Ezviz.png"
     },
@@ -1937,12 +1937,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/FanShu.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/FanShu.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/FanShu.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/FanShu.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/FanShu.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/FanShu.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/FanShu.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/FanShu.stoverride"
       },
       "imageUrl": "./assets/icons/be615d38da-FanShu.png"
     },
@@ -1975,12 +1975,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/FenBi.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/FenBi.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/FenBi.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/FenBi.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/FenBi.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/FenBi.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/FenBi.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/FenBi.stoverride"
       },
       "imageUrl": "./assets/icons/6f6e9d6ae6-FenBi.png"
     },
@@ -2010,12 +2010,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Freshippo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Freshippo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Freshippo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Freshippo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Freshippo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Freshippo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Freshippo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Freshippo.stoverride"
       },
       "imageUrl": "./assets/icons/3465a1abe4-Freshippo.png"
     },
@@ -2046,12 +2046,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Goofish.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Goofish.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Goofish.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Goofish.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Goofish.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Goofish.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Goofish.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Goofish.stoverride"
       },
       "imageUrl": "./assets/icons/bdb0861f8d-xianyu.png"
     },
@@ -2082,12 +2082,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Google.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Google.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Google.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Google.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Google.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Google.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Google.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Google.stoverride"
       },
       "imageUrl": "./assets/icons/139a816101-google.png"
     },
@@ -2126,12 +2126,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HimalayaFM.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/HimalayaFM.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/HimalayaFM.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/HimalayaFM.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/HimalayaFM.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/HimalayaFM.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HimalayaFM.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/HimalayaFM.stoverride"
       },
       "imageUrl": "./assets/icons/cbe3fef148-ximalaya.png"
     },
@@ -2161,12 +2161,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HOK_GameHelper.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/HOK_GameHelper.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/HOK_GameHelper.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/HOK_GameHelper.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/HOK_GameHelper.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/HOK_GameHelper.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HOK_GameHelper.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/HOK_GameHelper.stoverride"
       },
       "imageUrl": "./assets/icons/28841fc9de-HOK_GameHelper.png"
     },
@@ -2198,12 +2198,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/IQIYI.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/IQIYI.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/IQIYI.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/IQIYI.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/IQIYI.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/IQIYI.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/IQIYI.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/IQIYI.stoverride"
       },
       "imageUrl": "./assets/icons/1f7c785544-aiqiyi-1-.png"
     },
@@ -2234,12 +2234,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/IQIYI_Ssports.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/IQIYI_Ssports.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/IQIYI_Ssports.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/IQIYI_Ssports.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/IQIYI_Ssports.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/IQIYI_Ssports.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/IQIYI_Ssports.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/IQIYI_Ssports.stoverride"
       },
       "imageUrl": "./assets/icons/2b225da884-aiqiyitiyu.png"
     },
@@ -2270,12 +2270,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/JingdongWaimai.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/JingdongWaimai.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/JingdongWaimai.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/JingdongWaimai.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/JingdongWaimai.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/JingdongWaimai.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/JingdongWaimai.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/JingdongWaimai.stoverride"
       },
       "imageUrl": "./assets/icons/0d5ef9d856-jingdong.png"
     },
@@ -2306,12 +2306,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/KDocs.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/KDocs.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/KDocs.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/KDocs.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/KDocs.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/KDocs.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/KDocs.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/KDocs.stoverride"
       },
       "imageUrl": "./assets/icons/5399e636f7-wps.png"
     },
@@ -2343,12 +2343,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Keep.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Keep.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Keep.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Keep.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Keep.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Keep.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Keep.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Keep.stoverride"
       },
       "imageUrl": "./assets/icons/6b6f3c52dd-keep.png"
     },
@@ -2380,12 +2380,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/KuwoMusic.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/KuwoMusic.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/KuwoMusic.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/KuwoMusic.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/KuwoMusic.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/KuwoMusic.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/KuwoMusic.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/KuwoMusic.stoverride"
       },
       "imageUrl": "./assets/icons/ea5cf50b9c-kuwomusic.png"
     },
@@ -2421,12 +2421,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Kwai.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Kwai.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Kwai.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Kwai.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Kwai.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Kwai.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Kwai.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Kwai.stoverride"
       },
       "imageUrl": "./assets/icons/5053c9162b-kuaishou.png"
     },
@@ -2456,12 +2456,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/LuckinCoffee.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/LuckinCoffee.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/LuckinCoffee.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/LuckinCoffee.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/LuckinCoffee.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/LuckinCoffee.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/LuckinCoffee.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/LuckinCoffee.stoverride"
       },
       "imageUrl": "./assets/icons/16c3013238-luckin.png"
     },
@@ -2491,12 +2491,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MaFengWo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MaFengWo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MaFengWo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MaFengWo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MaFengWo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MaFengWo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MaFengWo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MaFengWo.stoverride"
       },
       "imageUrl": "./assets/icons/11f9404782-MaFengWo.png"
     },
@@ -2527,12 +2527,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MaiDuiDui.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MaiDuiDui.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MaiDuiDui.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MaiDuiDui.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MaiDuiDui.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MaiDuiDui.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MaiDuiDui.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MaiDuiDui.stoverride"
       },
       "imageUrl": "./assets/icons/fe758c657e-MaiDuiDui.png"
     },
@@ -2570,12 +2570,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MangoTV.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MangoTV.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MangoTV.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MangoTV.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MangoTV.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MangoTV.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MangoTV.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MangoTV.stoverride"
       },
       "imageUrl": "./assets/icons/e389d6e56f-mangguotv.png"
     },
@@ -2610,12 +2610,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MeetYou.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MeetYou.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MeetYou.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MeetYou.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MeetYou.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MeetYou.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MeetYou.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MeetYou.stoverride"
       },
       "imageUrl": "./assets/icons/db7155557d-MeetYou.png"
     },
@@ -2647,12 +2647,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/miHoYoBBS.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/miHoYoBBS.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/miHoYoBBS.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/miHoYoBBS.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/miHoYoBBS.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/miHoYoBBS.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/miHoYoBBS.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/miHoYoBBS.stoverride"
       },
       "imageUrl": "./assets/icons/e4cd3d11ce-miHoYoBBS.png"
     },
@@ -2739,12 +2739,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MyBlockAds.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MyBlockAds.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MyBlockAds.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MyBlockAds.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MyBlockAds.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MyBlockAds.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MyBlockAds.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MyBlockAds.stoverride"
       },
       "imageUrl": "./assets/icons/e4915f6c5d-MyBlockAds.png"
     },
@@ -2776,12 +2776,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QQ.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/QQ.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/QQ.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/QQ.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/QQ.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/QQ.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QQ.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/QQ.stoverride"
       },
       "imageUrl": "./assets/icons/4b83a58657-qq.png"
     },
@@ -2809,12 +2809,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QQMusic.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/QQMusic.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/QQMusic.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/QQMusic.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/QQMusic.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/QQMusic.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QQMusic.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/QQMusic.stoverride"
       },
       "imageUrl": "./assets/icons/16e7235689-QQMusic.png"
     },
@@ -2845,12 +2845,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QuarkScanKing.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/QuarkScanKing.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/QuarkScanKing.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/QuarkScanKing.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/QuarkScanKing.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/QuarkScanKing.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QuarkScanKing.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/QuarkScanKing.stoverride"
       },
       "imageUrl": "./assets/icons/dc25726480-quark.png"
     },
@@ -2882,12 +2882,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/RevenueCat.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/RevenueCat.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/RevenueCat.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/RevenueCat.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/RevenueCat.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/RevenueCat.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/RevenueCat.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/RevenueCat.stoverride"
       },
       "imageUrl": "./assets/icons/04d1508a8a-RevenueCat.png"
     },
@@ -2920,12 +2920,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/SF-Express.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/SF-Express.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/SF-Express.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/SF-Express.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/SF-Express.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/SF-Express.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/SF-Express.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/SF-Express.stoverride"
       },
       "imageUrl": "./assets/icons/666692338a-shunfeng.png"
     },
@@ -2982,12 +2982,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Soul.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Soul.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Soul.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Soul.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Soul.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Soul.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Soul.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Soul.stoverride"
       },
       "imageUrl": "./assets/icons/d2a5eecf46-soul.png"
     },
@@ -3456,12 +3456,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/SplashAdGuard.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/SplashAdGuard.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/SplashAdGuard.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/SplashAdGuard.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/SplashAdGuard.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/SplashAdGuard.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/SplashAdGuard.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/SplashAdGuard.stoverride"
       },
       "imageUrl": "./assets/icons/14e9e65049-SplashAdGuard.png"
     },
@@ -3492,12 +3492,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Spotify.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Spotify.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Spotify.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Spotify.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Spotify.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Spotify.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Spotify.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Spotify.stoverride"
       },
       "imageUrl": "./assets/icons/dd5173e785-spotify.png"
     },
@@ -3531,12 +3531,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TaoBao.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/TaoBao.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/TaoBao.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/TaoBao.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/TaoBao.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/TaoBao.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TaoBao.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/TaoBao.stoverride"
       },
       "imageUrl": "./assets/icons/bde1cada65-taobao.png"
     },
@@ -3566,12 +3566,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TaobaoTravel.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/TaobaoTravel.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/TaobaoTravel.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/TaobaoTravel.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/TaobaoTravel.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/TaobaoTravel.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TaobaoTravel.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/TaobaoTravel.stoverride"
       },
       "imageUrl": "./assets/icons/741466c2c1-TaobaoTravel.png"
     },
@@ -3601,12 +3601,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TaoPiaoPiao.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/TaoPiaoPiao.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/TaoPiaoPiao.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/TaoPiaoPiao.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/TaoPiaoPiao.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/TaoPiaoPiao.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TaoPiaoPiao.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/TaoPiaoPiao.stoverride"
       },
       "imageUrl": "./assets/icons/57e374e0cc-TaoPiaoPiao.png"
     },
@@ -3637,12 +3637,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TencentDocs.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/TencentDocs.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/TencentDocs.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/TencentDocs.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/TencentDocs.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/TencentDocs.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TencentDocs.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/TencentDocs.stoverride"
       },
       "imageUrl": "./assets/icons/0b355859fe-TencentDocs.png"
     },
@@ -3673,12 +3673,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ThunderCloudDisk.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ThunderCloudDisk.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ThunderCloudDisk.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ThunderCloudDisk.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ThunderCloudDisk.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ThunderCloudDisk.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ThunderCloudDisk.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ThunderCloudDisk.stoverride"
       },
       "imageUrl": "./assets/icons/076ffe4012-xunlei.png"
     },
@@ -3708,12 +3708,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/UkiPure.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/UkiPure.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/UkiPure.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/UkiPure.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/UkiPure.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/UkiPure.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/UkiPure.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/UkiPure.stoverride"
       },
       "imageUrl": "./assets/icons/6666667242-UkiPure.png"
     },
@@ -3752,12 +3752,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Umetrip.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Umetrip.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Umetrip.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Umetrip.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Umetrip.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Umetrip.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Umetrip.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Umetrip.stoverride"
       },
       "imageUrl": "./assets/icons/43d22e25ff-hanglvzonghengumetrip.png"
     },
@@ -3789,12 +3789,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/V2EX.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/V2EX.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/V2EX.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/V2EX.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/V2EX.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/V2EX.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/V2EX.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/V2EX.stoverride"
       },
       "imageUrl": "./assets/icons/598206bffe-V2ex.png"
     },
@@ -3822,12 +3822,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/WebPage.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/WebPage.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/WebPage.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/WebPage.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/WebPage.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/WebPage.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/WebPage.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/WebPage.stoverride"
       },
       "imageUrl": "./assets/icons/dee5d01bce-Alook.png"
     },
@@ -3859,12 +3859,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/XiaoCan.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/XiaoCan.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/XiaoCan.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/XiaoCan.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/XiaoCan.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/XiaoCan.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/XiaoCan.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/XiaoCan.stoverride"
       },
       "imageUrl": "./assets/icons/37f600c7f4-XiaoCan.png"
     },
@@ -3894,12 +3894,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/XiaoHeiHe.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/XiaoHeiHe.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/XiaoHeiHe.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/XiaoHeiHe.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/XiaoHeiHe.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/XiaoHeiHe.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/XiaoHeiHe.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/XiaoHeiHe.stoverride"
       },
       "imageUrl": "./assets/icons/2ba50b7d2b-XiaoHeiHe.png"
     },
@@ -3943,12 +3943,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/XueQiu.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/XueQiu.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/XueQiu.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/XueQiu.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/XueQiu.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/XueQiu.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/XueQiu.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/XueQiu.stoverride"
       },
       "imageUrl": "./assets/icons/62323a28f0-XueQiu.png"
     },
@@ -3983,12 +3983,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ZhuanZhuan.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ZhuanZhuan.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ZhuanZhuan.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ZhuanZhuan.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ZhuanZhuan.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ZhuanZhuan.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ZhuanZhuan.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ZhuanZhuan.stoverride"
       },
       "imageUrl": "./assets/icons/ca468e27f8-ZhuanZhuan.png"
     },
@@ -4018,12 +4018,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DjDuoDuo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DjDuoDuo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DjDuoDuo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DjDuoDuo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DjDuoDuo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DjDuoDuo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DjDuoDuo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DjDuoDuo.stoverride"
       },
       "imageUrl": "./assets/icons/0438e4071e-DJmusic.png"
     },
@@ -4051,12 +4051,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HTTPDNSGuard.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/HTTPDNSGuard.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/HTTPDNSGuard.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/HTTPDNSGuard.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/HTTPDNSGuard.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/HTTPDNSGuard.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HTTPDNSGuard.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/HTTPDNSGuard.stoverride"
       },
       "imageUrl": "./assets/icons/c69255e21d-HTTPDNSGuard.png"
     },
@@ -4086,12 +4086,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Pinterest.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Pinterest.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Pinterest.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Pinterest.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Pinterest.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Pinterest.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Pinterest.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Pinterest.stoverride"
       },
       "imageUrl": "./assets/icons/c37705efb2-Pinterest.png"
     },
@@ -4122,12 +4122,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Duolingo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Duolingo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Duolingo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Duolingo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Duolingo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Duolingo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Duolingo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Duolingo.stoverride"
       },
       "imageUrl": "./assets/icons/adbfaa3bf8-Duolingo.png"
     },
@@ -4155,12 +4155,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DNSLeakGuard.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DNSLeakGuard.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DNSLeakGuard.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DNSLeakGuard.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DNSLeakGuard.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DNSLeakGuard.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DNSLeakGuard.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DNSLeakGuard.stoverride"
       },
       "imageUrl": "./assets/icons/245327e4f3-Stash.png"
     },
@@ -4188,12 +4188,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DNSLeakGuard_Custom.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/DNSLeakGuard_Custom.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/DNSLeakGuard_Custom.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/DNSLeakGuard_Custom.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/DNSLeakGuard_Custom.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/DNSLeakGuard_Custom.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/DNSLeakGuard_Custom.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/DNSLeakGuard_Custom.stoverride"
       },
       "imageUrl": "./assets/icons/245327e4f3-Stash.png"
     },
@@ -4227,12 +4227,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MeiTuan.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/MeiTuan.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/MeiTuan.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/MeiTuan.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/MeiTuan.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/MeiTuan.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/MeiTuan.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/MeiTuan.stoverride"
       },
       "imageUrl": "./assets/icons/eb7e189bf6-meituan.png"
     },
@@ -4268,12 +4268,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Trakt.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Trakt.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Trakt.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Trakt.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Trakt.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Trakt.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Trakt.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Trakt.stoverride"
       },
       "imageUrl": "./assets/icons/11d6d6a34e-trakt.png"
     },
@@ -4301,12 +4301,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Volunteer.AdBlock.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Volunteer.AdBlock.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Volunteer.AdBlock.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Volunteer.AdBlock.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Volunteer.AdBlock.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Volunteer.AdBlock.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Volunteer.AdBlock.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Volunteer.AdBlock.stoverride"
       },
       "imageUrl": "./assets/icons/117ed2edf2-Volunteer.png"
     },
@@ -4341,12 +4341,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChaoXingStudy.AdBlock.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ChaoXingStudy.AdBlock.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ChaoXingStudy.AdBlock.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ChaoXingStudy.AdBlock.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ChaoXingStudy.AdBlock.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ChaoXingStudy.AdBlock.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChaoXingStudy.AdBlock.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ChaoXingStudy.AdBlock.stoverride"
       },
       "imageUrl": "./assets/icons/8c4e86c843-ChaoXingStudy.png"
     },
@@ -4377,12 +4377,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Floaty.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Floaty.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Floaty.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Floaty.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Floaty.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Floaty.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Floaty.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Floaty.stoverride"
       },
       "imageUrl": "./assets/icons/a7cec8ae22-Floaty.png"
     },
@@ -4413,12 +4413,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CamScanner.VIP.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CamScanner.VIP.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CamScanner.VIP.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CamScanner.VIP.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CamScanner.VIP.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CamScanner.VIP.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CamScanner.VIP.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CamScanner.VIP.stoverride"
       },
       "imageUrl": "./assets/icons/118f2c857a-CSsaomiaoquannengwang.png"
     },
@@ -4448,12 +4448,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/FilmNoir.Unlock.v2.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/FilmNoir.Unlock.v2.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/FilmNoir.Unlock.v2.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/FilmNoir.Unlock.v2.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/FilmNoir.Unlock.v2.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/FilmNoir.Unlock.v2.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/FilmNoir.Unlock.v2.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/FilmNoir.Unlock.v2.stoverride"
       },
       "imageUrl": "./assets/icons/1a48616d4c-FilmNoir.png"
     },
@@ -4483,12 +4483,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/iRingo.Location.Native.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/iRingo.Location.Native.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/iRingo.Location.Native.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/iRingo.Location.Native.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/iRingo.Location.Native.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/iRingo.Location.Native.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/iRingo.Location.Native.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/iRingo.Location.Native.stoverride"
       },
       "imageUrl": "./assets/icons/366eea8ac7-ios_location_services-250x250.jpg"
     },
@@ -4519,12 +4519,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QuShangWang.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/QuShangWang.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/QuShangWang.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/QuShangWang.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/QuShangWang.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/QuShangWang.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QuShangWang.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/QuShangWang.stoverride"
       },
       "imageUrl": "./assets/icons/6918928ccb-512x512bb.jpg"
     },
@@ -4552,12 +4552,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Biliverse.Enhanced.Native.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Biliverse.Enhanced.Native.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Biliverse.Enhanced.Native.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Biliverse.Enhanced.Native.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Biliverse.Enhanced.Native.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Biliverse.Enhanced.Native.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Biliverse.Enhanced.Native.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Biliverse.Enhanced.Native.stoverride"
       },
       "imageUrl": "./assets/icons/fbf2bfadcf-icon_rounded.png"
     },
@@ -4587,12 +4587,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AppRaven.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/AppRaven.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/AppRaven.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/AppRaven.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/AppRaven.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/AppRaven.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AppRaven.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/AppRaven.stoverride"
       },
       "imageUrl": "./assets/icons/1b52ad07a7-AppRaven.png"
     },
@@ -4622,12 +4622,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CamScanner.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CamScanner.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CamScanner.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CamScanner.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CamScanner.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CamScanner.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CamScanner.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CamScanner.stoverride"
       },
       "imageUrl": "./assets/icons/118f2c857a-CSsaomiaoquannengwang.png"
     },
@@ -4680,12 +4680,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CMS_Adblock.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CMS_Adblock.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CMS_Adblock.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CMS_Adblock.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CMS_Adblock.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CMS_Adblock.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CMS_Adblock.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CMS_Adblock.stoverride"
       },
       "imageUrl": "./assets/icons/5e538dbf20-CMSPlayer.png"
     },
@@ -4715,12 +4715,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Filmix.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Filmix.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Filmix.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Filmix.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Filmix.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Filmix.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Filmix.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Filmix.stoverride"
       },
       "imageUrl": "./assets/icons/f2788e732a-filmix.png"
     },
@@ -4750,12 +4750,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/GitHub.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/GitHub.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/GitHub.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/GitHub.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/GitHub.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/GitHub.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/GitHub.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/GitHub.stoverride"
       },
       "imageUrl": "./assets/icons/6947b4fe16-github.png"
     },
@@ -4785,12 +4785,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Listenify.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Listenify.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Listenify.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Listenify.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Listenify.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Listenify.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Listenify.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Listenify.stoverride"
       },
       "imageUrl": "./assets/icons/32bb97d299-Listenify.png"
     },
@@ -4821,12 +4821,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Railway12306.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Railway12306.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Railway12306.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Railway12306.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Railway12306.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Railway12306.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Railway12306.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Railway12306.stoverride"
       },
       "imageUrl": "./assets/icons/73e363579b-12306.png"
     },
@@ -4862,12 +4862,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/RevenueCat_baby.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/RevenueCat_baby.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/RevenueCat_baby.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/RevenueCat_baby.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/RevenueCat_baby.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/RevenueCat_baby.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/RevenueCat_baby.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/RevenueCat_baby.stoverride"
       },
       "imageUrl": "./assets/icons/04d1508a8a-RevenueCat.png"
     },
@@ -4898,12 +4898,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Vistopia.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Vistopia.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Vistopia.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Vistopia.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Vistopia.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Vistopia.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Vistopia.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Vistopia.stoverride"
       },
       "imageUrl": "./assets/icons/b77e1e31f7-Vistopia.png"
     },
@@ -4933,12 +4933,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/VVebo.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/VVebo.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/VVebo.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/VVebo.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/VVebo.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/VVebo.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/VVebo.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/VVebo.stoverride"
       },
       "imageUrl": "./assets/icons/08809449a0-VVebo.png"
     },
@@ -4972,12 +4972,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/XPTV.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/XPTV.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/XPTV.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/XPTV.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/XPTV.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/XPTV.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/XPTV.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/XPTV.stoverride"
       },
       "imageUrl": "./assets/icons/4218a56779-XPTV.png"
     },
@@ -5009,12 +5009,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ArchimedesFM.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ArchimedesFM.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ArchimedesFM.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ArchimedesFM.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ArchimedesFM.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ArchimedesFM.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ArchimedesFM.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ArchimedesFM.stoverride"
       },
       "imageUrl": "./assets/icons/803e15c5c6-ArchimedesFM.png"
     },
@@ -5044,12 +5044,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChaoGeJiaoYu.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ChaoGeJiaoYu.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ChaoGeJiaoYu.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ChaoGeJiaoYu.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ChaoGeJiaoYu.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ChaoGeJiaoYu.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ChaoGeJiaoYu.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ChaoGeJiaoYu.stoverride"
       },
       "imageUrl": "./assets/icons/1dce8a4b61-ChaoGeJiaoYu.png"
     },
@@ -5079,12 +5079,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Forward.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Forward.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Forward.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Forward.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Forward.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Forward.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Forward.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Forward.stoverride"
       },
       "imageUrl": "./assets/icons/0e34147948-forward.png"
     },
@@ -5115,12 +5115,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/PandaTV.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/PandaTV.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/PandaTV.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/PandaTV.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/PandaTV.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/PandaTV.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/PandaTV.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/PandaTV.stoverride"
       },
       "imageUrl": "./assets/icons/a0ed39b65f-pandaTV.png"
     },
@@ -5150,12 +5150,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QWeather.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/QWeather.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/QWeather.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/QWeather.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/QWeather.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/QWeather.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/QWeather.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/QWeather.stoverride"
       },
       "imageUrl": "./assets/icons/b2e26b9bd8-QWeather.png"
     },
@@ -5306,12 +5306,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Redirect.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Redirect.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Redirect.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Redirect.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Redirect.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Redirect.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Redirect.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Redirect.stoverride"
       },
       "imageUrl": "./assets/icons/5fd3c38d34-Web_302.png"
     },
@@ -5342,12 +5342,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ShuiYinMao.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/ShuiYinMao.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/ShuiYinMao.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/ShuiYinMao.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/ShuiYinMao.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/ShuiYinMao.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/ShuiYinMao.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/ShuiYinMao.stoverride"
       },
       "imageUrl": "./assets/icons/d965799014-Doraemon-1045.png"
     },
@@ -5383,12 +5383,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Reven.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Reven.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Reven.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Reven.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Reven.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Reven.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Reven.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Reven.stoverride"
       },
       "imageUrl": "./assets/icons/c51af58be9-RevenueCat.png"
     },
@@ -5418,12 +5418,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/usAgePro.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/usAgePro.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/usAgePro.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/usAgePro.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/usAgePro.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/usAgePro.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/usAgePro.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/usAgePro.stoverride"
       },
       "imageUrl": "./assets/icons/6f2a3b086b-usAgePro.svg"
     },
@@ -5451,12 +5451,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Bilibili.ADBlock.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Bilibili.ADBlock.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Bilibili.ADBlock.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Bilibili.ADBlock.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Bilibili.ADBlock.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Bilibili.ADBlock.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Bilibili.ADBlock.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Bilibili.ADBlock.stoverride"
       },
       "imageUrl": "./assets/icons/048e418c43-bilibili.png"
     },
@@ -5488,12 +5488,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Telegram.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Telegram.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Telegram.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Telegram.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Telegram.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Telegram.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Telegram.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Telegram.stoverride"
       },
       "imageUrl": "./assets/icons/3dec1fa224-telegram.png"
     },
@@ -5523,12 +5523,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HuPu.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/HuPu.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/HuPu.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/HuPu.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/HuPu.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/HuPu.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/HuPu.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/HuPu.stoverride"
       },
       "imageUrl": "./assets/icons/f6a5866a08-HuPu.png"
     },
@@ -5561,12 +5561,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/YouTube-ADBlock-Enhanced.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/YouTube-ADBlock-Enhanced.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/YouTube-ADBlock-Enhanced.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/YouTube-ADBlock-Enhanced.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/YouTube-ADBlock-Enhanced.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/YouTube-ADBlock-Enhanced.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/YouTube-ADBlock-Enhanced.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/YouTube-ADBlock-Enhanced.stoverride"
       },
       "imageUrl": "./assets/icons/ffa5b06d47-Youtube.png"
     },
@@ -5594,12 +5594,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BiliBili.Global.Native.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/BiliBili.Global.Native.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/BiliBili.Global.Native.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/BiliBili.Global.Native.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/BiliBili.Global.Native.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/BiliBili.Global.Native.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/BiliBili.Global.Native.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/BiliBili.Global.Native.stoverride"
       },
       "imageUrl": "./assets/icons/38639467d4-icon_rounded.png"
     },
@@ -5627,12 +5627,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Biliverse.Redirect.Native.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/Biliverse.Redirect.Native.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/Biliverse.Redirect.Native.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/Biliverse.Redirect.Native.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/Biliverse.Redirect.Native.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/Biliverse.Redirect.Native.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/Biliverse.Redirect.Native.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/Biliverse.Redirect.Native.stoverride"
       },
       "imageUrl": "./assets/icons/9321c09658-icon_rounded.png"
     },
@@ -5660,12 +5660,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AppleOSMonitor.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/AppleOSMonitor.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/AppleOSMonitor.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/AppleOSMonitor.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/AppleOSMonitor.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/AppleOSMonitor.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AppleOSMonitor.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/AppleOSMonitor.stoverride"
       },
       "imageUrl": "./assets/icons/464fb3512d-apple.png"
     },
@@ -5693,12 +5693,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AppStoreMonitor.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/AppStoreMonitor.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/AppStoreMonitor.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/AppStoreMonitor.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/AppStoreMonitor.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/AppStoreMonitor.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/AppStoreMonitor.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/AppStoreMonitor.stoverride"
       },
       "imageUrl": "./assets/icons/0c5ca1f754-AppStore.png"
     },
@@ -5733,12 +5733,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CookieTask.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/CookieTask.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/CookieTask.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/CookieTask.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/CookieTask.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/CookieTask.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/CookieTask.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/CookieTask.stoverride"
       },
       "imageUrl": "./assets/icons/5c43401ba1-cookie.png"
     },
@@ -5772,12 +5772,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/GLaDOS.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/GLaDOS.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/GLaDOS.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/GLaDOS.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/GLaDOS.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/GLaDOS.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/GLaDOS.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/GLaDOS.stoverride"
       },
       "imageUrl": "./assets/icons/2f313e1d6e-GLaDOS-01.png"
     },
@@ -5808,12 +5808,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/IPAManager.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/IPAManager.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/IPAManager.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/IPAManager.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/IPAManager.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/IPAManager.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/IPAManager.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/IPAManager.stoverride"
       },
       "imageUrl": "./assets/icons/0c5ca1f754-AppStore.png"
     },
@@ -5843,12 +5843,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/iTunes.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/iTunes.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/iTunes.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/iTunes.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/iTunes.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/iTunes.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/iTunes.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/iTunes.stoverride"
       },
       "imageUrl": "./assets/icons/95299c200d-iTunes.png"
     },
@@ -5879,12 +5879,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/NodeSeek.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/NodeSeek.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/NodeSeek.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/NodeSeek.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/NodeSeek.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/NodeSeek.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/NodeSeek.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/NodeSeek.stoverride"
       },
       "imageUrl": "./assets/icons/c0a8e2d6da-nodeseek.png"
     },
@@ -5914,12 +5914,12 @@
       ],
       "needsMitm": true,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TestFlightMonitor.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/TestFlightMonitor.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/TestFlightMonitor.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/TestFlightMonitor.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/TestFlightMonitor.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/TestFlightMonitor.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/TestFlightMonitor.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/TestFlightMonitor.stoverride"
       },
       "imageUrl": "./assets/icons/fac97c9a63-testflight.png"
     },
@@ -5947,12 +5947,12 @@
       "mitmHosts": [],
       "needsMitm": false,
       "urls": {
-        "raw": "https://raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/UAPI_HotBoard.stoverride",
-        "cdn": "https://cdn.jsdelivr.net/gh/your98k/Rule-Hub@main/Stash/UAPI_HotBoard.stoverride",
-        "page": "https://your98k.github.io/Rule-Hub/files/Stash/UAPI_HotBoard.stoverride"
+        "raw": "https://rules.jumes.cc.cd/files/Stash/UAPI_HotBoard.stoverride",
+        "cdn": "https://rules.jumes.cc.cd/files/Stash/UAPI_HotBoard.stoverride",
+        "page": "https://rules.jumes.cc.cd/files/Stash/UAPI_HotBoard.stoverride"
       },
       "install": {
-        "stash": "https://link.stash.ws/install-override/raw.githubusercontent.com/your98k/Rule-Hub/main/Stash/UAPI_HotBoard.stoverride"
+        "stash": "https://link.stash.ws/install-override/rules.jumes.cc.cd/files/Stash/UAPI_HotBoard.stoverride"
       },
       "imageUrl": "./assets/icons/0daf0aa3a0-FlameFill.png"
     }
